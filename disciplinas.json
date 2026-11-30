@@ -101,7 +101,7 @@
     },
     {
         "Disciplina": "Segurança do Trabalho",
-        "Professor": "",
+        "Professor": "Thaissa",
         "Período": "5"
     },
     {
@@ -115,8 +115,8 @@
         "Período": "6"
     },
     {
-        "Disciplina": "Instalações Industriais",
-        "Professor": "Danilo dos Santos Oliveira",
+        "Disciplina": "Transmissão e Distribuição de Energia Elétrica",
+        "Professor": "Paulo Sergio Zanin Junior",
         "Período": "7"
     },
     {
@@ -125,8 +125,8 @@
         "Período": "7"
     },
     {
-        "Disciplina": "Transmissão e Distribuição de Energia Elétrica",
-        "Professor": "Paulo Sergio Zanin Junior",
+        "Disciplina": "Subestações",
+        "Professor": "Danilo dos Santos Oliveira",
         "Período": "7"
     },
     {
@@ -135,7 +135,7 @@
         "Período": "7"
     },
     {
-        "Disciplina": "Subestações",
+        "Disciplina": "Instalações Industriais",
         "Professor": "Danilo dos Santos Oliveira",
         "Período": "7"
     },
@@ -156,13 +156,18 @@
     },
     {
         "Disciplina": "Automação Industrial I",
-        "Professor": "",
+        "Professor": "Thaissa",
         "Período": "8"
     },
     {
         "Disciplina": "Análise de Sistemas Elétricos",
         "Professor": "Alana da Silva Magalhaes",
         "Período": "8"
+    },
+    {
+        "Disciplina": "Automação Industrial II",
+        "Professor": "Carlos Roberto da Silveira Junior",
+        "Período": "9"
     },
     {
         "Disciplina": "Sistema de Radioenlace",
@@ -172,11 +177,6 @@
     {
         "Disciplina": "Legislação e Ética",
         "Professor": "Fabio da Silva Marques",
-        "Período": "9"
-    },
-    {
-        "Disciplina": "Automação Industrial II",
-        "Professor": "Carlos Roberto da Silveira Junior",
         "Período": "9"
     },
     {
